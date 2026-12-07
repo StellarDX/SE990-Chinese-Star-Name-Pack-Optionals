@@ -11,12 +11,12 @@ Star "TIC 202510300/HIP 75696/Gaia DR3 1615529687576202880/AG+60 969/BD+61 1509/
 	AppMagn         5.9
 	Class           "K5III"
 	// Measures     
-	//MassSol         
-	//RadSol          
-	//LumBol          
+	MassSol         0.925
+	RadSol          37.9
+	LumBol          346.0722240706768 // 计算的值
 	Teff            4044 // Gaia DR4
 	FeH             -0.358
-	//Age             
+	Age             11.220184543019634355910389464779 // log(Age) = 10.05
 }
 
 // Object HD 137389  ---  Star  ---  OID=@425996   (@@8418,0)  ---  coobox=1617 
@@ -32,12 +32,12 @@ Star "TIC 202505095/HIP 75256/Gaia DR3 1616457469231459840/AG+62 876/BD+62 1410/
 	AppMagn         5.986
 	Class           "A0Vp(SiHg)"
 	// Measures     
-	// MassSol         
-	//RadSol          
-	//LumBol          
+	MassSol         2.85
+	RadSol          2.725
+	LumBol          71.05312540826682 // 计算的值
 	Teff            10152 // Gaia DR4
 	FeH             0.729
-	//Age             
+	Age             0.15488166189124813446716178411231 // log(Age) = 8.19
 }
 
 // Object HD 137443  ---  High Proper Motion Star  ---  OID=@425951   (@@8413,7)  ---  coobox=1616 
@@ -53,12 +53,12 @@ Star "TIC 202505374/AP J15223844+6320292/HIP 75260/Gaia DR3 1640795227831970432/
 	AppMagn         5.712
 	Class           "K4III"
 	// Measures     
-	//MassSol         
-	//RadSol          
-	//LumBol          
+	MassSol         1.1
+	RadSol          18.3
+	LumBol          108.91642851378384 // 计算的值
 	Teff            4359 // Gaia DR4
 	FeH             0.062
-	//Age             
+	Age             7.9432823472428150206591828283639 // log(Age) = 9.9
 }
 
 // Object HD 138852  ---  High Proper Motion Star  ---  OID=@401558   (@@8402,0)  ---  coobox=1607 
@@ -74,10 +74,10 @@ Star "TIC 202511282/AP J15305578+6412313/HIP 75974/Gaia DR3 1640963934147686912/
 	AppMagn         5.738
 	Class           "K0III-IV"
 	// Measures     
-	//MassSol         
-	//RadSol          
-	//LumBol          
+	MassSol         2.405
+	RadSol          10.115
+	LumBol          57.28247507727693 // 计算的值
 	Teff            4993 // Gaia DR4
 	FeH             0.050
-	//Age             
+	Age             0.74989420933245582730218427561514 // log(Age) = 8.875
 }
