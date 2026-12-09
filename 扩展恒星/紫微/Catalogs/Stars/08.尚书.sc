@@ -11,6 +11,7 @@ Star "TIC 202510300/HIP 75696/Gaia DR3 1615529687576202880/AG+60 969/BD+61 1509/
 	AppMagn         5.9
 	Class           "K5III"
 	// Measures     
+	AbsMagn         -0.7249894914142437 // +0.225
 	MassSol         0.925
 	RadSol          37.9
 	LumBol          346.0722240706768 // 计算的值
@@ -32,6 +33,7 @@ Star "TIC 202505095/HIP 75256/Gaia DR3 1616457469231459840/AG+62 876/BD+62 1410/
 	AppMagn         5.986
 	Class           "A0Vp(SiHg)"
 	// Measures     
+	AbsMagn         0.18114272138848053 // +0.015
 	MassSol         2.85
 	RadSol          2.725
 	LumBol          71.05312540826682 // 计算的值
@@ -53,6 +55,7 @@ Star "TIC 202505374/AP J15223844+6320292/HIP 75260/Gaia DR3 1640795227831970432/
 	AppMagn         5.712
 	Class           "K4III"
 	// Measures     
+	AbsMagn         0.23633738274283828 // 0.075
 	MassSol         1.1
 	RadSol          18.3
 	LumBol          108.91642851378384 // 计算的值
@@ -74,6 +77,7 @@ Star "TIC 202511282/AP J15305578+6412313/HIP 75974/Gaia DR3 1640963934147686912/
 	AppMagn         5.738
 	Class           "K0III-IV"
 	// Measures     
+	AbsMagn         0.60115047297139 // +0.0875
 	MassSol         2.405
 	RadSol          10.115
 	LumBol          57.28247507727693 // 计算的值

@@ -15,6 +15,7 @@ Star "HD 20084 Aa"
 	DateUpdated     "2026-12-06"
 	ParentBody      "HD 20084 A"
 	Class           "G5IIFe-1CH2Ba1:"
+	AbsMagn         0.2303666990462918 // -0.0988
 	MassSol         2.375
 	RadSol          10.85
 	LumBol          69.62925942369756 // 计算的值

@@ -11,6 +11,7 @@ Star "TIC 232982544/HIP 78893/Gaia DR3 1643563042195991424/PLX 3670/AG+67 690/BD
 	AppMagn         5.441
 	Class           "A0Vn"
 	// Measures     
+	AbsMagn         0.9182900150677897 // +0.0125
 	MassSol         2.275
 	RadSol          2.1225
 	LumBol          44.39480554018103 // 计算的值

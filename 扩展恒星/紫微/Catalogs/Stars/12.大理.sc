@@ -11,6 +11,7 @@ Star "TIC 154093124/HIP 68537/Gaia DR3 1674262437635644288/AG+68 576/BD+69 733/G
 	AppMagn         6.329
 	Class           "K5III?"
 	// Measures     
+	AbsMagn         -0.9614205930595565 // +0.33 - 0.35
 	MassSol         2.45
 	RadSol          32.2
 	LumBol          330.4556398880849 // 计算的值

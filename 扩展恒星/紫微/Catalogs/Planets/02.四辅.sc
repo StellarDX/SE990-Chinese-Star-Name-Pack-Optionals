@@ -34,6 +34,7 @@ Star "HD 113049 A" // Gaia DR4
 	DateUpdated     "2026-12-04"
 	ParentBody      "TIC 198486253"
 	Class           "K0III"
+	AbsMagn         -0.019949239089917373 // +0.1125
 	MassSol         2.775
 	RadSol          14.25
 	LumBol          108.85028481034415 // 计算的值

@@ -25,6 +25,7 @@ Star "TIC 420656936/HIP 4283/Gaia DR3 573196890693529088/2MASS J00545311+8342266
 	AppMagn         5.59
 	Class           "A4V"
 	// Measures     
+	AbsMagn         1.030888455895476 // -0.0995
 	MassSol         2.13
 	RadSol          2.775
 	LumBol          32.229120071124534 // 计算的值

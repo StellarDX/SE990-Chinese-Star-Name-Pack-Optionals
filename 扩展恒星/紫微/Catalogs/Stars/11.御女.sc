@@ -11,6 +11,7 @@ Star "TIC 288268410/AP J17193713+8008108/HIP 84769/Gaia DR3 1709691004385812864/
 	AppMagn         5.706
 	Class           "K5III"
 	// Measures     
+	AbsMagn         -1.9570887949779556 // +0.395
 	MassSol         1.8 // https://koreascience.or.kr/article/JAKO201809951099198.page
 	RadSol          50.3
 	LumBol          1034.7
@@ -32,6 +33,7 @@ Star "TIC 229613892/AP J18294500+7732493/HIP 90647/Gaia DR3 2293540887145084800/
 	AppMagn         5.644
 	Class           "K4III"
 	// Measures     
+	AbsMagn         -0.14943301678302418 // -0.05
 	MassSol         1.525
 	RadSol          18.45
 	LumBol          125.74378604775843 // 计算的值
