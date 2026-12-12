@@ -42,16 +42,16 @@ Star "HD 113049 A" // Gaia DR4
 	FeH             0.088
 	Age             0.53088444423098835220046186836775 // log(Age) = 8.725
 
-	BinaryOrbit // 生成
+	BinaryOrbit // Gaia DR4 OrbitalAlternative
 	{
-		RefPlane        "Equator"
-		Period          11.7264008
-		SemiMajorAxis   5.33162374
-		Eccentricity    0.359369226
-		Inclination     0.63023448
-		AscendingNode   0
-		ArgOfPericenter 180.739388
-		MeanAnomaly     -146.289352
+		PeriodDays      1975.746371829349
+		//SemiMajorAxis   1.2831917600827514 // 8.487928535419375 mas (A)
+		Eccentricity    0.1280127900319996
+		Inclination     143.21219344465837
+		AscendingNode   32.45176881439587
+		Epoch           2458045.94938892144518 // 2017.5 + 109.67751215414518 d
+		ArgOfPericenter 199.67138679600188
+		MeanAnomaly     0
 	}
 }
 
