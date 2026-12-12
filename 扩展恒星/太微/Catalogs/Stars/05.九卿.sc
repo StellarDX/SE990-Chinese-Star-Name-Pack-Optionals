@@ -1,0 +1,21 @@
+// Object * 32 Com  ---  Star  ---  OID=@1991197   (@@41421,1)  ---  coobox=13899 
+// Object types: Near-IR Source (λ < 3 µm),Variable Star,Double or Multiple Star,Star,Infra-Red Source 
+Remove "HIP 62807"
+Star "TIC 92128119/HIP 62807/Gaia DR3 3934695788422370944/32 Com/AG+17 1329/BD+17 2551/BDS 6292 A/CCDM J12521+1705A/FK5 1333/GC 17464/GCRV 7701/GEN# +1.00111862/GSC 01449-00991/HD 111862/HIC 62807/HR 4884/IDS 12472+1737 A/IRAS 12497+1720/IRC +20249/N30 2965/NSV 19508/PMC 90-93 928/PPM 129402/SAO 100309/SKY# 23939/SRS 31333/TYC 1449-991-1/UBV M 18759/YZ 17 4777/[HFE83] 908/2MASS J12521225+1704263/WDS J12522+1704A/Gaia DR1 3934695784125629056/WEB 11135/Gaia DR2 3934695788420101376"
+{
+	DateUpdated     "2026-12-12"
+	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
+	RA              12 52 12.256995756
+	Dec             17 4 26.189078484
+	Parallax        3.0421
+	AppMagn         6.28
+	Class           "M4III?"
+	// Measures     
+	AbsMagn         -1.3816325695374287 // +0.0775
+	MassSol         3.375
+	RadSol          64.75
+	LumBol          884.542422347799 // 计算的值
+	Teff            3912 // Gaia DR4
+	FeH             0.634
+	Age             0.27227013080779123813326925926018 // log(Age) = 8.435
+}
